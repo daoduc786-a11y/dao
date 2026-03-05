@@ -1,0 +1,19 @@
+{
+  "name": "delivery-app-backend",
+  "version": "1.0.0",
+  "description": "Delivery App MVP Backend API",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "sqlite3": "^5.1.7",
+    "socket.io": "^4.7.4",
+    "uuid": "^9.0.1"
+  }
+}
